@@ -1,2 +1,1 @@
-# mgsv-wiki-auto-test
-WIP automation testing
+Change to test trigger
