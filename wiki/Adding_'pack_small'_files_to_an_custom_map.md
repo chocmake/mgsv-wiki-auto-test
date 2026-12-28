@@ -4,6 +4,9 @@ permalink: /Adding_'pack_small'_files_to_an_custom_map/
 tags: [FoxKit]
 ---
 
+![](/assets/Adding_'pack_small'_files_to_an_custom_map/File-1.png)![](/assets/Adding_'pack_small'_files_to_an_custom_map/File-2.png)
+{:.center}
+
 ## Requirements
 
   - [Foxtool](https://github.com/Atvaark/FoxTool/releases/tag/v0.2.6)

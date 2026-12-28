@@ -6,7 +6,7 @@ tags: [Tools, File Tools]
 
 {% include infobox dev="BobDoleOwndU" site="https://github.com/BobDoleOwndU/AutoPftxsTool" download="https://github.com/BobDoleOwndU/AutoPftxsTool/releases" %}
 
-AutoPftxsTool is an open-source automatic .pftxs unpacker and repacker
+AutoPftxsTool is an open-source automatic .[pftxs](/PFTXS) unpacker and repacker
 for Metal Gear Solid V: The Phantom Pain written by BobDoleOwndU. It
 simplifies the process of adding new textures or sub-textures to a
 .pftxs file as it eliminates the need to edit an .xml with new entries
