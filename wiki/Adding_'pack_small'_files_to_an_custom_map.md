@@ -1,7 +1,7 @@
 ---
 title: Adding "pack small" files to an custom map
 permalink: /Adding_'pack_small'_files_to_an_custom_map/
-tags: [FoxKit]
+tags: [FoxKit, Files]
 ---
 
 ## Requirements
