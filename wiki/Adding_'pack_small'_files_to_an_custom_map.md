@@ -6,7 +6,7 @@ tags: [FoxKit]
 
 ## Requirements
 
-  - [Foxtool](https://github.com/Atvaark/FoxTool/releases/tag/v0.2.6)
+  - [Foxtool](https://github.com/Atvaark/FoxTool/releases/)
   - Hexadecimal editor
     ([HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) works
     fine)
