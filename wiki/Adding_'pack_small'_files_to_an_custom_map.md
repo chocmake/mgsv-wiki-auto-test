@@ -19,7 +19,7 @@ tags: [FoxKit]
 
 First thing you want to do is download the required files from the
 GitHub Repo
-![](/assets/GitHub%20repo%20download%20example.png){:.left width="175px"}
+![](/assets/GitHub%20repo%20download%20example.png){:.left width="17px"}
 
 After downloading open the .zip with WinRAR, if you use the default
 files explorer it will take ages to open
