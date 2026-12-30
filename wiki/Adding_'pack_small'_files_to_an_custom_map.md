@@ -12,7 +12,7 @@ tags: [FoxKit]
     fine)
   - [pack_small](https://github.com/TheHuntingParty/TPP-Pack-small)
     files
-  - Winrar
+  - [Winrar](#)
   - [Bulk Rename Utility](https://www.bulkrenameutility.co.uk/)
 
 ## Making the game load the pack_small files
