@@ -4,6 +4,10 @@ permalink: /Adding_'pack_small'_files_to_an_custom_map/
 tags: [FoxKit]
 ---
 
+Another page edit
+
+![](/assets/AutoPftxsTool/renamed_file.png)
+
 ## Requirements
 
   - [Foxtool](https://github.com/Atvaark/FoxTool/releases/tag/v0.2.6)
