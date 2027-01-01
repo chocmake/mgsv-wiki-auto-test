@@ -15,7 +15,7 @@ tags: [FoxKit]
   - Winrar
   - [Bulk Rename Utility](https://www.bulkrenameutility.co.uk/)
 
-## Making the game load the pack_small files
+## Making the game load the `pack_small` files
 
 First thing you want to do is download the required files from the
 GitHub Repo

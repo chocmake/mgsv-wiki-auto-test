@@ -1,8 +1,13 @@
 ---
 title: AutoPftxsTool
 permalink: /AutoPftxsTool/
-tags: [Tools, File Tools]
+tags: [Anim, File Tools, FoxKit, Tools]
 ---
+
+## Hi there
+
+![](/assets/AutoPftxsTool/heck_yeah.png){:.inline} ![](/assets/AutoPftxsTool/File-2.png){:.inline}
+{:.center}
 
 {% include infobox dev="BobDoleOwndU" site="https://github.com/BobDoleOwndU/AutoPftxsTool" download="https://github.com/BobDoleOwndU/AutoPftxsTool/releases" %}
 
