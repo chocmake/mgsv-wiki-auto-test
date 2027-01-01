@@ -1,7 +1,7 @@
 ---
 title: Adding "pack small" files to an custom map
 permalink: /Adding_'pack_small'_files_to_an_custom_map/
-tags: [FoxKit]
+tags: [FoxKit, Animation, Missions, Phx, Reference, MotherBaseStage, Research]
 ---
 
 ## Requirements
@@ -12,7 +12,7 @@ tags: [FoxKit]
     fine)
   - [pack_small](https://github.com/TheHuntingParty/TPP-Pack-small)
     files
-  - Winrar
+  - [Winrar](#)
   - [Bulk Rename Utility](https://www.bulkrenameutility.co.uk/)
 
 ## Making the game load the pack_small files
